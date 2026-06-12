@@ -1,6 +1,6 @@
-package com.qwencloud.service;
+package com.legacypilot.service;
 
-import com.qwencloud.entity.AnalysisTask;
+import com.legacypilot.entity.AnalysisTask;
 import org.springframework.stereotype.Service;
 
 @Service

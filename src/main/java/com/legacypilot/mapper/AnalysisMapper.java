@@ -1,4 +1,4 @@
-package com.qwencloud.mapper;
+package com.legacypilot.mapper;
 
 public interface AnalysisMapper {
 }

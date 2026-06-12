@@ -1,7 +1,7 @@
-package com.qwencloud.controller;
+package com.legacypilot.controller;
 
-import com.qwencloud.entity.AnalysisTask;
-import com.qwencloud.service.AnalysisService;
+import com.legacypilot.entity.AnalysisTask;
+import com.legacypilot.service.AnalysisService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;

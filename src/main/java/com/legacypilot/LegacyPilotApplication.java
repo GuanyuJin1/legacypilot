@@ -1,12 +1,12 @@
-package com.qwencloud;
+package com.legacypilot;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class QwenCloudApplication {
+public class LegacyPilotApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(QwenCloudApplication.class, args);
+        SpringApplication.run(LegacyPilotApplication.class, args);
     }
 }

@@ -11,10 +11,10 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.qwencloud</groupId>
-    <artifactId>qwencloud</artifactId>
+    <groupId>com.legacypilot</groupId>
+    <artifactId>legacypilot</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>QwenCloud</name>
+    <name>LegacyPilot</name>
 
     <properties>
         <java.version>17</java.version>
